@@ -1,0 +1,25 @@
+{
+  "routes": [
+    { "path": "/", "title": "Nori & Co. — Architectural Wardrobe & Objects" },
+    { "path": "/collections", "title": "Collections — Nori & Co." },
+    { "path": "/collections/:handle", "title": "Collection Detail — Nori & Co." },
+    { "path": "/products/:handle", "title": "Product Detail — Nori & Co." },
+    { "path": "/lookbook", "title": "Lookbook — Nori & Co." },
+    { "path": "/lookbook/:slug", "title": "Lookbook Story — Nori & Co." },
+    { "path": "/studios", "title": "Flagship Pickup Studios — Zurich & Copenhagen | Nori & Co." },
+    { "path": "/about", "title": "About — Nori & Co." },
+    { "path": "/faq", "title": "Frequently Asked Questions — Nori & Co." },
+    { "path": "/shipping", "title": "Shipping & Studio Pickup — Nori & Co." },
+    { "path": "/returns", "title": "Returns & Exchanges — Nori & Co." },
+    { "path": "/contact", "title": "Contact & Studio Appointments — Nori & Co." },
+    { "path": "/privacy", "title": "Privacy Notice — Nori & Co." },
+    { "path": "/terms", "title": "Terms of Sale — Nori & Co." },
+    { "path": "/cart", "title": "Shopping Bag — Nori & Co." },
+    { "path": "/admin", "title": "Storefront Console — Nori & Co." },
+    { "path": "/admin/overview", "title": "Overview — Storefront Console | Nori & Co." },
+    { "path": "/admin/studios", "title": "Studios — Storefront Console | Nori & Co." },
+    { "path": "/admin/merchandising", "title": "Merchandising — Storefront Console | Nori & Co." },
+    { "path": "/admin/inquiries", "title": "Inquiries — Storefront Console | Nori & Co." },
+    { "path": "/admin/shopify-setup", "title": "Shopify Setup — Storefront Console | Nori & Co." }
+  ]
+}
