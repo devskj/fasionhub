@@ -48,7 +48,7 @@ const FAQ_ITEMS = [
     a: "Select Studio Pickup in your shopping bag and choose either Zurich (Talstrasse 84) or Copenhagen (Bredgade 42). Pieces shown as in stock at that location are pressed, packed, and held at the studio counter within 2 hours in Zurich and 3 hours in Copenhagen.",
   },
   {
-    q: "How do Nori & Co. outerwear silhouettes fit?",
+    q: "How do Tarin House outerwear silhouettes fit?",
     a: "Coats and blazers follow European architectural tailoring with deliberate shoulder ease so heavyweight 5-gauge merino layers comfortably underneath. Choose your regular size for a clean columnar line, or contact our client desk for exact flat measurements.",
   },
   {
@@ -220,7 +220,7 @@ export function PrivacyPage() {
     <LegalShell
       eyebrow="Data Governance"
       title="Privacy & Cookie Notice"
-      intro="How Nori & Co. processes shopping bag cookies, client inquiries, and Shopify checkout redirects."
+      intro="How Tarin House processes shopping bag cookies, client inquiries, and Shopify checkout redirects."
     >
       <section className="space-y-3">
         <h2 className="font-display text-[20px] font-semibold text-[#0A0A0A]">

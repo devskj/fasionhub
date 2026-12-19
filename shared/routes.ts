@@ -10,7 +10,7 @@ export interface AppRouteDefinition {
 export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   {
     path: "/",
-    title: "Nori & Co. — Architectural Wardrobe & Objects",
+    title: "Tarin House — Architectural Wardrobe & Objects",
     ssr: true,
     indexable: true,
     changefreq: "daily",
@@ -18,7 +18,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/collections",
-    title: "Collections — Nori & Co.",
+    title: "Collections — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "daily",
@@ -26,7 +26,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/lookbook",
-    title: "Lookbook — Nori & Co.",
+    title: "Lookbook — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "weekly",
@@ -34,7 +34,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/studios",
-    title: "Flagship Pickup Studios — Zurich & Copenhagen | Nori & Co.",
+    title: "Flagship Pickup Studios — Zurich & Copenhagen | Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "weekly",
@@ -42,7 +42,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/about",
-    title: "About — Nori & Co.",
+    title: "About — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -50,7 +50,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/faq",
-    title: "Frequently Asked Questions — Nori & Co.",
+    title: "Frequently Asked Questions — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -58,7 +58,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/shipping",
-    title: "Shipping & Studio Pickup — Nori & Co.",
+    title: "Shipping & Studio Pickup — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -66,7 +66,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/returns",
-    title: "Returns & Exchanges — Nori & Co.",
+    title: "Returns & Exchanges — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -74,7 +74,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/contact",
-    title: "Contact & Studio Appointments — Nori & Co.",
+    title: "Contact & Studio Appointments — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -82,7 +82,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/privacy",
-    title: "Privacy Notice — Nori & Co.",
+    title: "Privacy Notice — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -90,7 +90,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/terms",
-    title: "Terms of Sale — Nori & Co.",
+    title: "Terms of Sale — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "monthly",
@@ -101,7 +101,7 @@ export const STATIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
 export const DYNAMIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   {
     path: "/collections/:handle",
-    title: "Collection Detail — Nori & Co.",
+    title: "Collection Detail — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "daily",
@@ -109,7 +109,7 @@ export const DYNAMIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/products/:handle",
-    title: "Product Detail — Nori & Co.",
+    title: "Product Detail — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "daily",
@@ -117,7 +117,7 @@ export const DYNAMIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
   },
   {
     path: "/lookbook/:slug",
-    title: "Lookbook Story — Nori & Co.",
+    title: "Lookbook Story — Tarin House",
     ssr: true,
     indexable: true,
     changefreq: "weekly",
@@ -128,43 +128,43 @@ export const DYNAMIC_PUBLIC_ROUTES: AppRouteDefinition[] = [
 export const CSR_NOINDEX_ROUTES: AppRouteDefinition[] = [
   {
     path: "/cart",
-    title: "Shopping Bag — Nori & Co.",
+    title: "Shopping Bag — Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin",
-    title: "Storefront Console — Nori & Co.",
+    title: "Storefront Console — Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin/overview",
-    title: "Overview — Storefront Console | Nori & Co.",
+    title: "Overview — Storefront Console | Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin/studios",
-    title: "Studios — Storefront Console | Nori & Co.",
+    title: "Studios — Storefront Console | Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin/merchandising",
-    title: "Merchandising — Storefront Console | Nori & Co.",
+    title: "Merchandising — Storefront Console | Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin/inquiries",
-    title: "Inquiries — Storefront Console | Nori & Co.",
+    title: "Inquiries — Storefront Console | Tarin House",
     ssr: false,
     indexable: false,
   },
   {
     path: "/admin/shopify-setup",
-    title: "Shopify Setup — Storefront Console | Nori & Co.",
+    title: "Shopify Setup — Storefront Console | Tarin House",
     ssr: false,
     indexable: false,
   },

@@ -6,7 +6,7 @@ import { StorefrontLayout } from "@/components/StorefrontLayout";
 export default function NotFound() {
   useEffect(() => {
     if (typeof document === "undefined") return;
-    document.title = "Page Not Found — Nori & Co.";
+    document.title = "Page Not Found — Tarin House";
     let robots = document.querySelector<HTMLMetaElement>('meta[name="robots"]');
     let created = false;
     if (!robots) {
@@ -37,7 +37,7 @@ export default function NotFound() {
         </h1>
         <p className="mt-4 max-w-[48ch] text-[14px] leading-relaxed text-[#52525B]">
           The requested storefront route, collection handle, or piece identifier
-          could not be located in the Nori &amp; Co. catalog.
+          could not be located in the Tarin House catalog.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

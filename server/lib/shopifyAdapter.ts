@@ -399,7 +399,7 @@ export function mapShopifyProduct(node: any): StorefrontProduct {
       preferredCol?.title || enrichment?.collectionTitle || "Catalog",
     category: node.productType || enrichment?.category || "Piece",
     material: enrichment?.material || "Storefront Managed",
-    origin: enrichment?.origin || "Nori & Co. Production",
+    origin: enrichment?.origin || "Tarin House Production",
     description: node.description || enrichment?.description || "",
     specs: enrichment?.specs ?? [
       {

@@ -1,8 +1,8 @@
-# Nori & Co. — Architecture & Design
+# Tarin House — Architecture & Design
 
 ## Architectural Overview
 
-Nori & Co. (`MERCHANT · Shopify`) is a server-rendered headless Shopify storefront and multi-branch studio retail application built on React 19, Express, tRPC, Drizzle ORM (MySQL), Tailwind CSS v4, and Vite SSR.
+Tarin House (`MERCHANT · Shopify`) is a server-rendered headless Shopify storefront and multi-branch studio retail application built on React 19, Express, tRPC, Drizzle ORM (MySQL), Tailwind CSS v4, and Vite SSR.
 
 ### System of Record Boundary
 - **Shopify owns 100% of commerce state**: products, variants, pricing, inventory availability, cart line items, and hosted checkout (`ShopifyStorefrontAdapter` in `server/lib/shopifyAdapter.ts`).
@@ -33,5 +33,5 @@ Nori & Co. (`MERCHANT · Shopify`) is a server-rendered headless Shopify storefr
 - **Typography System**: `Geist` (`400`, `500`, `600`, `-0.03em` display tracking) paired with `Geist Mono` (`tabular-nums`) for prices, SKU codes, quantities, timestamps, and opening hours.
 - **Brand Essence**: Architectural wardrobe and minimalist home-objects retail label uniting Zurich precision and Copenhagen restraint. Adjectives: Architectural, Restrained, Tactile.
 - **Brand Voice**: Factual, quiet, material-first. Examples: "Virgin wool, milled in Biella. Ready for same-day pickup in Zurich." / "Twelve permanent silhouettes. Two studios."
-- **Wordmark & Logo**: Clean `NORI & CO.` uppercase tracked wordmark paired with a geometric monochrome square `N` mark (`client/public/favicon.svg`, `client/public/brand-icon.png`).
+- **Wordmark & Logo**: Clean `TARIN HOUSE` uppercase tracked wordmark paired with a geometric monochrome square `T` mark (`client/public/favicon.svg`, `client/public/brand-icon.png`).
 - **Signature Brand Color**: Obsidian Monochrome (`#0A0A0A` on `#FFFFFF`).

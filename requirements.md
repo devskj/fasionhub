@@ -1,9 +1,9 @@
-# Nori & Co. — Product Requirements
+# Tarin House — Product Requirements
 
 ## Core Product Scope
-1. **Brand & Visual System**: Pure Swiss gallery monochrome light-mode storefront for **Nori & Co.**, an architectural wardrobe and minimalist home-objects label operating flagship pickup studios in Zurich (`Europe/Zurich`) and Copenhagen (`Europe/Copenhagen`). Zero colored badges, zero gradients, zero warm beige/cream, zero occurrences of the word "templates" in public UI copy, zero real PII.
+1. **Brand & Visual System**: Pure Swiss gallery monochrome light-mode storefront for **Tarin House**, an architectural wardrobe and minimalist home-objects label operating flagship pickup studios in Zurich (`Europe/Zurich`) and Copenhagen (`Europe/Copenhagen`). Zero colored badges, zero gradients, zero warm beige/cream, zero occurrences of the word "templates" in public UI copy, zero real PII.
 2. **Shopify-Only Commerce Architecture**:
-   - `ShopifyStorefrontAdapter` integrates live with the enabled Shopify development store (`zine-dcdhr4-41.myshopify.com`, Storefront GraphQL & Cart API `2025-10`, live `NORI10` discount code, `cdn.shopify.com` media, dynamic store currency, and hosted `checkoutUrl` handoff) via managed `SHOPIFY_STORE_DOMAIN` + `SHOPIFY_STOREFRONT_ACCESS_TOKEN`, while automatically preserving **Fixture Storefront Preview Mode** whenever a Marketplace remixer opens a fresh clone before connecting Shopify.
+   - `ShopifyStorefrontAdapter` integrates live with the enabled Shopify development store (`zine-dcdhr4-41.myshopify.com`, Storefront GraphQL & Cart API `2025-10`, live demo discount code `NORI10`, `cdn.shopify.com` media, dynamic store currency, and hosted `checkoutUrl` handoff) via managed `SHOPIFY_STORE_DOMAIN` + `SHOPIFY_STOREFRONT_ACCESS_TOKEN`, while automatically preserving **Fixture Storefront Preview Mode** whenever a Marketplace remixer opens a fresh clone before connecting Shopify.
    - Strictly zero local `products`, `productVariants`, `inventoryBalances`, or `orders` tables, and zero Stripe dependencies or routes.
    - Seed fixtures in `seed/demo.ts`: 12 monochrome pieces, 28 variants, 4 collections, 2 flagship pickup studios, 3 lookbook editorials, and clean fictional customer inquiries.
 3. **Public Storefront Routes (Request-Time SSR + True 404)**:

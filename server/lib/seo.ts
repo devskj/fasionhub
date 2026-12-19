@@ -152,7 +152,7 @@ export function buildRouteSeoMetadata(params: {
   const orgSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    name: "Nori & Co.",
+    name: "Tarin House",
     description:
       "Architectural wardrobe and minimalist home-objects label operating flagship pickup studios in Zurich and Copenhagen.",
     logo: toAbsoluteOrRelativeUrl(origin, "/brand-icon.png"),
@@ -162,7 +162,7 @@ export function buildRouteSeoMetadata(params: {
   const websiteSchema: Record<string, unknown> = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    name: "Nori & Co.",
+    name: "Tarin House",
     ...(origin
       ? {
           url: origin,
@@ -190,7 +190,7 @@ export function buildRouteSeoMetadata(params: {
     studios.map(studio => ({
       "@context": "https://schema.org",
       "@type": "ClothingStore",
-      name: `Nori & Co. — ${studio.name}`,
+      name: `Tarin House — ${studio.name}`,
       telephone: studio.phone,
       email: studio.email,
       image: toAbsoluteOrRelativeUrl(origin, studio.imageUrl),
@@ -207,10 +207,10 @@ export function buildRouteSeoMetadata(params: {
 
   if (statusCode === 404) {
     return {
-      title: "Page Not Found — Nori & Co.",
+      title: "Page Not Found — Tarin House",
       description:
-        "The requested storefront page or piece could not be found in the Nori & Co. catalog.",
-      keywords: "Nori & Co., architectural wardrobe, minimalist objects",
+        "The requested storefront page or piece could not be found in the Tarin House catalog.",
+      keywords: "Tarin House, architectural wardrobe, minimalist objects",
       ogType: "website",
       ogImage: toAbsoluteOrRelativeUrl(origin, MEDIA.HERO_GALLERY),
       canonicalUrl: null,
@@ -235,7 +235,7 @@ export function buildRouteSeoMetadata(params: {
         material: product.material,
         brand: {
           "@type": "Brand",
-          name: "Nori & Co.",
+          name: "Tarin House",
         },
         offers: product.variants.map(v => ({
           "@type": "Offer",
@@ -251,9 +251,9 @@ export function buildRouteSeoMetadata(params: {
       };
 
       return {
-        title: `${product.title} — Nori & Co.`,
+        title: `${product.title} — Tarin House`,
         description: `${product.subtitle}. ${product.description}`.slice(0, 158),
-        keywords: `${product.title}, ${product.collectionTitle}, ${product.material}, Nori & Co., Zurich, Copenhagen`,
+        keywords: `${product.title}, ${product.collectionTitle}, ${product.material}, Tarin House, Zurich, Copenhagen`,
         ogType: "product",
         ogImage: toAbsoluteOrRelativeUrl(origin, product.imageUrl),
         canonicalUrl,
@@ -281,9 +281,9 @@ export function buildRouteSeoMetadata(params: {
     const col = collections.find(c => c.handle === colMatch[1]);
     if (col) {
       return {
-        title: `${col.title} Collection — Nori & Co.`,
+        title: `${col.title} Collection — Tarin House`,
         description: `${col.subtitle}. ${col.description}`.slice(0, 158),
-        keywords: `${col.title}, Nori & Co., architectural fashion, monochrome objects, Zurich, Copenhagen`,
+        keywords: `${col.title}, Tarin House, architectural fashion, monochrome objects, Zurich, Copenhagen`,
         ogType: "website",
         ogImage: toAbsoluteOrRelativeUrl(origin, col.heroImageUrl),
         canonicalUrl,
@@ -312,13 +312,13 @@ export function buildRouteSeoMetadata(params: {
         description: story.excerpt,
         image: toAbsoluteOrRelativeUrl(origin, story.heroImageUrl),
         datePublished: story.publishedAt,
-        author: { "@type": "Organization", name: "Nori & Co." },
-        publisher: { "@type": "Organization", name: "Nori & Co." },
+        author: { "@type": "Organization", name: "Tarin House" },
+        publisher: { "@type": "Organization", name: "Tarin House" },
       };
       return {
-        title: `${story.title} — Lookbook | Nori & Co.`,
+        title: `${story.title} — Lookbook | Tarin House`,
         description: story.excerpt.slice(0, 158),
-        keywords: `${story.title}, ${story.season}, Nori & Co. lookbook, architectural fashion`,
+        keywords: `${story.title}, ${story.season}, Tarin House lookbook, architectural fashion`,
         ogType: "article",
         ogImage: toAbsoluteOrRelativeUrl(origin, story.heroImageUrl),
         canonicalUrl,
@@ -341,16 +341,16 @@ export function buildRouteSeoMetadata(params: {
     { title: string; description: string; image?: string; extraJsonLd?: Record<string, unknown>[] }
   > = {
     "/": {
-      title: "Nori & Co. — Architectural Wardrobe & Monochrome Objects",
+      title: "Tarin House — Architectural Wardrobe & Monochrome Objects",
       description:
         "Twelve permanent monochrome silhouettes and milled studio objects, available online or for same-day pickup in Zurich and Copenhagen.",
       image: MEDIA.HERO_GALLERY,
       extraJsonLd: [websiteSchema, ...makeStudioSchemas()],
     },
     "/collections": {
-      title: "Collections & Full Catalog — Nori & Co.",
+      title: "Collections & Full Catalog — Tarin House",
       description:
-        "Browse the permanent Nori & Co. catalog across Outerwear, Knitwear & Shirting, Architectural Objects, and Leather & Utility.",
+        "Browse the permanent Tarin House catalog across Outerwear, Knitwear & Shirting, Architectural Objects, and Leather & Utility.",
       image: MEDIA.PROD_COAT_01,
       extraJsonLd: [
         makeBreadcrumb([
@@ -360,7 +360,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/lookbook": {
-      title: "Editorial Lookbook — Nori & Co.",
+      title: "Editorial Lookbook — Tarin House",
       description:
         "Seasonal monochrome studies photographed in Zurich and Copenhagen showcasing outerwear tailoring, stoneware vessels, and daily carry.",
       image: MEDIA.LOOKBOOK_01,
@@ -372,7 +372,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/studios": {
-      title: "Zurich & Copenhagen Pickup Studios — Nori & Co.",
+      title: "Zurich & Copenhagen Pickup Studios — Tarin House",
       description:
         "Visit our flagship studios on Talstrasse in Zurich and Bredgade in Copenhagen with live local opening hours and same-day order pickup.",
       image: MEDIA.STUDIO_ZURICH,
@@ -385,9 +385,9 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/about": {
-      title: "About Nori & Co. — Architectural Retail & Craft",
+      title: "About Tarin House — Architectural Retail & Craft",
       description:
-        "Learn how Nori & Co. pairs European wool mills, Danish ceramic workshops, and Swiss metal machining across two minimalist retail galleries.",
+        "Learn how Tarin House pairs European wool mills, Danish ceramic workshops, and Swiss metal machining across two minimalist retail galleries.",
       image: MEDIA.STUDIO_COPENHAGEN,
       extraJsonLd: [
         makeBreadcrumb([
@@ -397,7 +397,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/faq": {
-      title: "Frequently Asked Questions — Nori & Co.",
+      title: "Frequently Asked Questions — Tarin House",
       description:
         "Sizing guidance, garment care, same-day Zurich and Copenhagen studio pickup, international delivery, and returns.",
       extraJsonLd: [
@@ -408,7 +408,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/shipping": {
-      title: "Shipping & Same-Day Studio Pickup — Nori & Co.",
+      title: "Shipping & Same-Day Studio Pickup — Tarin House",
       description:
         "Complimentary tracked courier delivery on qualifying orders, Swiss and EU customs clarity, and 2-to-3 hour studio pickup in Zurich and Copenhagen.",
       extraJsonLd: [
@@ -419,7 +419,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/returns": {
-      title: "Returns & Studio Exchanges — Nori & Co.",
+      title: "Returns & Studio Exchanges — Tarin House",
       description:
         "30-day unworn returns and instant size exchanges at our Zurich and Copenhagen flagship studios.",
       extraJsonLd: [
@@ -430,7 +430,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/contact": {
-      title: "Contact & Private Studio Appointments — Nori & Co.",
+      title: "Contact & Private Studio Appointments — Tarin House",
       description:
         "Book a private wardrobe fitting in Zurich or Copenhagen, request garment measurements, or reach our press archive desk.",
       extraJsonLd: [
@@ -441,9 +441,9 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/privacy": {
-      title: "Privacy & Cookie Notice — Nori & Co.",
+      title: "Privacy & Cookie Notice — Tarin House",
       description:
-        "How Nori & Co. handles storefront cart cookies, studio appointment inquiries, and Shopify checkout handoff privacy.",
+        "How Tarin House handles storefront cart cookies, studio appointment inquiries, and Shopify checkout handoff privacy.",
       extraJsonLd: [
         makeBreadcrumb([
           { name: "Home", path: "/" },
@@ -452,9 +452,9 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/terms": {
-      title: "Terms of Sale — Nori & Co.",
+      title: "Terms of Sale — Tarin House",
       description:
-        "Terms governing online orders, Shopify hosted checkout, studio pickup reservations, and garment warranties at Nori & Co.",
+        "Terms governing online orders, Shopify hosted checkout, studio pickup reservations, and garment warranties at Tarin House",
       extraJsonLd: [
         makeBreadcrumb([
           { name: "Home", path: "/" },
@@ -463,7 +463,7 @@ export function buildRouteSeoMetadata(params: {
       ],
     },
     "/cart": {
-      title: "Shopping Bag — Nori & Co.",
+      title: "Shopping Bag — Tarin House",
       description:
         "Review your selected pieces, choose courier delivery or studio pickup, and proceed to Shopify checkout.",
     },
@@ -471,17 +471,17 @@ export function buildRouteSeoMetadata(params: {
 
   const matched = staticMeta[cleanPath] ?? {
     title: cleanPath.startsWith("/admin")
-      ? "Storefront Console — Nori & Co."
-      : "Nori & Co. — Architectural Wardrobe & Objects",
+      ? "Storefront Console — Tarin House"
+      : "Tarin House — Architectural Wardrobe & Objects",
     description:
-      "Nori & Co. headless Shopify storefront console for studio pickup hours, merchandising, and customer inquiries.",
+      "Tarin House headless Shopify storefront console for studio pickup hours, merchandising, and customer inquiries.",
   };
 
   return {
     title: matched.title,
     description: matched.description,
     keywords:
-      "Nori & Co., architectural wardrobe, minimalist objects, headless Shopify storefront, Zurich studio, Copenhagen studio",
+      "Tarin House, architectural wardrobe, minimalist objects, headless Shopify storefront, Zurich studio, Copenhagen studio",
     ogType: "website",
     ogImage: toAbsoluteOrRelativeUrl(origin, matched.image ?? MEDIA.HERO_GALLERY),
     canonicalUrl,
@@ -496,7 +496,7 @@ export function renderHeadTags(seo: RouteSeoMetadata): string {
     `<meta name="description" content="${escapeHtmlAttr(seo.description)}" />`,
     `<meta name="keywords" content="${escapeHtmlAttr(seo.keywords)}" />`,
     `<meta name="robots" content="${seo.noindex ? "noindex, nofollow" : "index, follow"}" />`,
-    `<meta property="og:site_name" content="Nori &amp; Co." />`,
+    `<meta property="og:site_name" content="Tarin House" />`,
     `<meta property="og:type" content="${seo.ogType}" />`,
     `<meta property="og:title" content="${escapeHtmlAttr(seo.title)}" />`,
     `<meta property="og:description" content="${escapeHtmlAttr(seo.description)}" />`,

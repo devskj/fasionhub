@@ -92,7 +92,7 @@ export default function Home() {
           <div className="relative aspect-[16/10] lg:aspect-auto lg:min-h-[540px] lg:col-span-6 overflow-hidden bg-[#F4F4F5]">
             <img
               src={MEDIA.HERO_GALLERY}
-              alt="Nori & Co. architectural black virgin wool overcoat in Zurich gallery light"
+              alt="Tarin House architectural black virgin wool overcoat in Zurich gallery light"
               loading="eager"
               decoding="sync"
               className="h-full w-full object-cover object-center"

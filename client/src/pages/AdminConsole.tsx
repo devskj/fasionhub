@@ -180,7 +180,7 @@ export default function AdminConsole() {
   // Set page title & noindex
   useEffect(() => {
     if (typeof document === "undefined") return;
-    document.title = `Storefront Console (${activeTab}) — Nori & Co.`;
+    document.title = `Storefront Console (${activeTab}) — Tarin House`;
   }, [activeTab]);
 
   // Filtered studio data
@@ -604,7 +604,7 @@ export default function AdminConsole() {
 
             <div>
               <h1 className="font-display text-[28px] sm:text-[34px] font-semibold tracking-[-0.03em] text-[#0A0A0A]">
-                Nori &amp; Co. Storefront Customizer
+                Tarin House Storefront Customizer
               </h1>
               <p className="mt-2 text-[14px] leading-relaxed text-[#52525B]">
                 Manage multi-branch studio hours, homepage announcement &amp;
@@ -683,7 +683,7 @@ export default function AdminConsole() {
       >
         <div>
           <div className="flex h-16 items-center justify-between border-b border-[#E5E5E5] px-5">
-            <Link href="/" aria-label="Return to Nori & Co. storefront">
+            <Link href="/" aria-label="Return to Tarin House storefront">
               <BrandMark />
             </Link>
             <MonoBadge tone={isRealAdmin ? "solid" : "tonal"}>

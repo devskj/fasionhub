@@ -125,7 +125,7 @@ export function StorefrontFooter() {
             <ul className="space-y-2.5 text-[13px] text-[#52525B]">
               <li>
                 <Link href="/about" className="hover:text-[#0A0A0A]">
-                  About Nori &amp; Co.
+                  About Tarin House
                 </Link>
               </li>
               <li>
@@ -163,7 +163,7 @@ export function StorefrontFooter() {
 
         <div className="mt-12 flex flex-col gap-3 border-t border-[#E5E5E5] pt-6 text-[12px] text-[#8C8C8C] sm:flex-row sm:items-center sm:justify-between">
           <p className="tabular-mono">
-            © {new Date().getUTCFullYear()} Nori &amp; Co. · Zurich &amp; Copenhagen
+            © {new Date().getUTCFullYear()} Tarin House · Zurich &amp; Copenhagen
           </p>
           <div className="flex items-center gap-6">
             <Link href="/privacy" className="hover:text-[#0A0A0A]">

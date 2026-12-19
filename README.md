@@ -1,4 +1,4 @@
-# Nori & Co. — Headless Shopify Storefront
+# Tarin House — Headless Shopify Storefront
 
 React / Express / tRPC / Drizzle starter, adapted from the Sandbox web-db-user template.
 

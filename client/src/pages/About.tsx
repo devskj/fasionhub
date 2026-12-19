@@ -44,7 +44,7 @@ export default function About() {
               Permanent architecture for wardrobe and studio.
             </h1>
             <p className="max-w-[54ch] text-[15px] leading-relaxed text-[#52525B]">
-              Nori &amp; Co. designs twelve foundational silhouettes and
+              Tarin House designs twelve foundational silhouettes and
               milled domestic objects produced without seasonal markdown cycles.
               Every garment and instrument is built to live in quiet dialogue
               with concrete, timber, and natural daylight.
@@ -69,7 +69,7 @@ export default function About() {
           <div className="lg:col-span-6 aspect-[4/3] overflow-hidden bg-[#F4F4F5]">
             <img
               src={MEDIA.STUDIO_COPENHAGEN}
-              alt="Nori & Co. Copenhagen flagship gallery interior"
+              alt="Tarin House Copenhagen flagship gallery interior"
               loading="eager"
               className="h-full w-full object-cover"
             />

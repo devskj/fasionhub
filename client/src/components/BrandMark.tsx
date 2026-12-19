@@ -21,13 +21,13 @@ export function BrandMark({
         <rect width="64" height="64" fill="#0A0A0A" />
         <rect x="4.5" y="4.5" width="55" height="55" stroke="#FFFFFF" strokeWidth="2" />
         <path
-          d="M18 48V16H24.5L39.5 38.5V16H46V48H39.5L24.5 25.5V48H18Z"
+          d="M16 16H48V23H36V48H28V23H16V16Z"
           fill="#FFFFFF"
         />
       </svg>
       {!compact && (
         <span className="font-display text-[14px] font-semibold tracking-[0.14em] text-[#0A0A0A] uppercase whitespace-nowrap">
-          Nori &amp; Co.
+          Tarin House
         </span>
       )}
     </span>

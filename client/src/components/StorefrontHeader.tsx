@@ -87,7 +87,7 @@ export function StorefrontHeader() {
             )}
           </button>
 
-          <Link href="/" className="shrink-0" aria-label="Nori & Co. Home">
+          <Link href="/" className="shrink-0" aria-label="Tarin House Home">
             <BrandMark />
           </Link>
         </div>
